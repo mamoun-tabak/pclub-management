@@ -1,0 +1,87 @@
+/* ...................................
+Errors Page
+................................... */
+
+.errors{
+    flex-direction: column;
+    height: calc(80vh - 76px);
+    
+}
+
+.errors h1{
+    color: var(--primary-color);
+    font-size: 160px;
+    line-height: .8;
+}
+
+.errors h2{
+    font-size: 40px;
+    line-height: .8;
+}
+
+/* ...................................
+Students.index Page
+................................... */
+
+body{
+    background-color: var(--white);
+    color: var(--secondary-color);
+}
+
+#button-addon2, nav .pagination li:last-child a{
+	border-radius: .25rem !important;
+	border-top-right-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+}
+
+.input-group .form-control, nav .pagination li:first-child a{
+	border-radius: .25rem !important;
+	border-top-left-radius: 0 !important;
+    border-bottom-left-radius: 0 !important;
+}
+
+table{
+    min-width: max-content;
+}
+
+.table-scroll::-webkit-scrollbar {
+    height: 2.8px;
+}
+
+.pagination{
+    padding-right: 0;
+}
+
+.pagination .page-item.active .page-link {
+    border-color: var(--secondary-color);
+    background-color: var(--secondary-color);
+}
+
+.pagination .page-link {
+    color: var(--secondary-color);
+}
+
+.pagination .page-link:focus{
+    box-shadow: 0 0 0 var(--secondary-color) !important;
+}
+
+.form-control:focus, .custom-select:focus, .input-group .btn-outline-secondary:focus{
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 #1c3d6a52 !important;
+}
+
+/* ...................................
+Settings Pages
+................................... */
+
+@media (min-width: 768px) {
+    .offset-md-1 {
+        margin-right: 8.333333% !important;
+        margin-left: 0 !important;
+    }
+}
+
+.list-group-item.active{
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
